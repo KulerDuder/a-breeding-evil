@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://rtqeaxwkofgj"]
+
+[ext_resource type="Script" uid="uid://4x25bd5dop35" path="res://player.gd" id="1_b8xjv"]
+[ext_resource type="Script" uid="uid://btr4gjcpsavis" path="res://camara.gd" id="3_ps0lg"]
+[ext_resource type="Script" uid="uid://co1e150d18msx" path="res://scene_manager.gd" id="4_b8xjv"]
+[ext_resource type="Script" uid="uid://it3x8gcse1ec" path="res://ambiente.gd" id="4_k21yc"]
+[ext_resource type="Script" uid="uid://la84dgp26lw6" path="res://acuarela_fx.gd" id="5_bnxp1"]
+
+[node name="Node3D" type="Node3D" unique_id=848579652]
+
+[node name="player" type="Node3D" parent="." unique_id=1341370028]
+script = ExtResource("1_b8xjv")
+
+[node name="cam" type="Node3D" parent="." unique_id=940594988]
+script = ExtResource("3_ps0lg")
+
+[node name="ambiente" type="Node3D" parent="." unique_id=1467884683]
+script = ExtResource("4_k21yc")
+
+[node name="scene_manager" type="Node3D" parent="." unique_id=1312639753]
+script = ExtResource("4_b8xjv")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1483776473]
+script = ExtResource("5_bnxp1")
